@@ -1222,3 +1222,6 @@ body > footer .foot-col .ih-social-links a {
 body > footer .foot-col .ih-social-links a:is(:hover, :focus-visible) {
   border-color: var(--ih-footer-link); background: #9ec4ff1c; color: #fff;
 }
+
+/* Auditoría 2026-11-29: texto legible en el selector activo del tema oscuro. */
+[data-theme="dark"] .calc-pill.active { color: #142138; }

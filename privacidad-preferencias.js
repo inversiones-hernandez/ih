@@ -44,7 +44,8 @@
  }
  function apply(){
   for(const frame of maps){const enabled=!!prefs?.external;frame.hidden=!enabled;const placeholder=frame.nextElementSibling;if(placeholder?.classList.contains('map-consent'))placeholder.hidden=enabled;if(enabled)frame.src=frame.dataset.mapSrc;else frame.removeAttribute('src');}
-  if(prefs&&!prefs.rememberTheme)try{localStorage.removeItem(THEME);}catch{}
+  if(!prefs?.rememberTheme)try{localStorage.removeItem(THEME);}catch{}
+  if(!prefs?.analytics)clearAnalyticsCookies();
   loadAnalytics();
  }
  const dialog=document.createElement('dialog');dialog.className='ih-privacy-dialog';dialog.setAttribute('aria-labelledby','privacy-title');
@@ -59,7 +60,7 @@
  document.body.append(banner);
  function open(){
   lastFocus=document.activeElement;
-  themeBox.checked=prefs?.rememberTheme??true;
+  themeBox.checked=prefs?.rememberTheme??false;
   if(analyticsBox)analyticsBox.checked=!!prefs?.analytics;
   if(externalBox)externalBox.checked=!!prefs?.external;
   if(typeof dialog.showModal==='function')dialog.showModal();else{dialog.setAttribute('open','');dialog.setAttribute('role','dialog');dialog.setAttribute('aria-modal','true');}
@@ -80,7 +81,7 @@
  dialog.querySelector('[data-necessary]').addEventListener('click',()=>save(false,false,false));
  dialog.addEventListener('close',()=>lastFocus?.focus());
  banner.querySelector('[data-options]').addEventListener('click',open);
- banner.querySelector('[data-accept]').addEventListener('click',()=>save(true,true,false));
- banner.querySelector('[data-reject]').addEventListener('click',()=>save(true,false,false));
+ banner.querySelector('[data-accept]').addEventListener('click',()=>save(prefs?.rememberTheme??false,true,false));
+ banner.querySelector('[data-reject]').addEventListener('click',()=>save(prefs?.rememberTheme??false,false,false));
  apply();
 })();
