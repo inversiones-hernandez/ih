@@ -106,19 +106,23 @@ if(!motionPreference.matches && 'IntersectionObserver' in window){
     }
   },{threshold:0.08});
 
-  document.querySelectorAll(`main h2, main h3, ${groups}`).forEach(element=>{
+  const entries=Array.from(document.querySelectorAll(`main h2, main h3, ${groups}`)).map(element=>{
     const isGroup=element.matches(groups);
-    if(!isGroup && element.closest(`${groups}, .ih-home .hero`))return;
-    if(element.closest('[hidden]') || !element.getClientRects().length)return;
+    if(!isGroup && element.closest(`${groups}, .ih-home .hero`))return null;
+    if(element.closest('[hidden]') || !element.getClientRects().length)return null;
     const {top,height}=element.getBoundingClientRect();
-    if(top<window.innerHeight || height>window.innerHeight)return;
+    if(top<window.innerHeight || height>window.innerHeight)return null;
+    let delay=0;
     if(isGroup){
       const siblings=Array.from(element.parentElement.children).filter(child=>child.matches(groups));
-      const delay=Math.min(siblings.indexOf(element),3)*45;
-      element.style.setProperty('--ih-enter-delay',`${delay}ms`);
+      delay=Math.min(siblings.indexOf(element),3)*45;
     }
+    return {element,isGroup,delay};
+  }).filter(Boolean);
+  for(const {element,isGroup,delay} of entries){
+    if(isGroup)element.style.setProperty('--ih-enter-delay',`${delay}ms`);
     enterObserver.observe(element);
-  });
+  }
 }
 
 // Acceso al inicio en todas las páginas, sin invadir WhatsApp.
