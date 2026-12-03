@@ -1,6 +1,6 @@
 # Preparación del consentimiento publicitario
 
-Fecha: 2 de diciembre de 2026. Estado: preparado para configuración, **publicidad desactivada**.
+Fecha: 2 de diciembre de 2026. Estado: mensaje europeo guardado en AdSense como **borrador no publicado**; publicidad desactivada en el código de la web.
 
 ## Situación actual
 
@@ -8,21 +8,23 @@ Fecha: 2 de diciembre de 2026. Estado: preparado para configuración, **publicid
 - Ninguna página carga automáticamente el script de AdSense.
 - El panel de IH permite medición opcional, apariencia y mapas cuando existen. Aceptar medición no debe conceder ad_storage, ad_user_data ni ad_personalization.
 - El panel de IH no es una CMP certificada y no debe presentarse como tal.
-- No se instalaron scripts de CMP ni se cambió la configuración de AdSense o GTM desde este trabajo.
+- No se instalaron scripts de CMP ni se activaron anuncios. En AdSense se añadió el nombre del sitio y el enlace de privacidad y se guardó el mensaje europeo como borrador. No se modificaron los ajustes globales de socios o finalidades ni el contenedor GTM.
 
-## Ruta propuesta en AdSense
+## Borrador ya preparado en AdSense
 
-Usar la herramienta **Privacidad y mensajes** de Google como primera opción para preparar el mensaje de normativas europeas. Alternativamente, elegir una CMP de la lista certificada de Google. No construir un formulario propio y llamarlo certificado.
+Nombre: IH — Consentimiento europeo — Borrador. Sitio: inversioneshernandezrd.com. Nombre visible: Inversiones Hernández RD. Política: https://inversioneshernandezrd.com/privacidad.html. Idioma principal español; inglés adicional. Opciones de consentir, no consentir, gestionar y cerrar sin consentir; rechazo habilitado en todas las regiones del mensaje. Optimización automática del mensaje desactivada. Sin logotipo de cabecera por ahora; se muestra el nombre del sitio. Estado observado: Borrador, interruptor Publicar desactivado y cero mensajes mostrados.
 
-1. Abrir AdSense y comprobar en Sitios que inversioneshernandezrd.com y pub-2272005848401303 corresponden a esta cuenta. Registrar el estado real; no suponer aprobación.
-2. En Privacidad y mensajes, revisar la configuración correspondiente a normativas europeas y crear el mensaje para el dominio correcto. Mantenerlo en borrador mientras se revisa.
-3. Usar el nombre real Inversiones Hernández RD y la URL pública https://inversioneshernandezrd.com/privacidad.html. Revisar idioma español y los demás idiomas según el tráfico real, sin inventar territorios visitados.
-4. Preparar opciones de consentir, no consentir y gestionar opciones, con lectura accesible y sin condicionar el acceso a las guías a aceptar anuncios. Revisar proveedores y finalidades seleccionados; no aprobarlos todos sin examinarlos.
-5. Preparar un mecanismo accesible de reapertura y retirada de decisiones publicitarias independiente del permiso de Analytics. Usar el mecanismo documentado de la CMP elegida, no una API o identificador inventado.
-6. Obtener el código real y las instrucciones de integración de esa configuración. El mecanismo de medición actual no debe autorizar publicidad ni sustituir el resultado de la CMP.
-7. Antes de publicar, integrar y probar en un entorno de revisión la CMP y el mecanismo publicitario elegido. No autorizar anuncios personalizados sin las señales válidas de la CMP en los territorios correspondientes. Decidir y documentar el comportamiento ante rechazo o falta de señal con arreglo a la configuración real y las políticas de Google.
-8. Actualizar privacidad y cookies con los proveedores, finalidades, almacenamiento y plazos efectivamente observados. Mantener coherencia con Criterios editoriales.
-9. Publicar únicamente con autorización expresa del titular, después de las pruebas. Activar publicidad es una decisión separada de corregir las guías.
+Los ajustes de cuenta mantienen 198 socios publicitarios de uso frecuente incluidos automáticamente, cobertura de mensajes activada, controles de interés legítimo habilitados por defecto y modo de consentimiento publicitario desactivado. No se cambiaron esos ajustes globales; su revisión sigue pendiente. El borrador no equivale a una integración probada ni a una aprobación legal.
+
+## Trabajo restante en AdSense
+
+1. Revisar socios publicitarios y finalidades de la cuenta; no tratar los 198 socios incluidos automáticamente como aprobados por el titular o revisados individualmente.
+2. Revisar el interés legítimo, los mensajes alternativos y el modo de consentimiento. No cambiar los ajustes globales sin evaluar su efecto sobre todas las propiedades de la cuenta.
+3. Revisar las etiquetas publicadas de GTM-W37WQ2SD cuando esté disponible la cuenta administradora. Evitar que GTM cargue anuncios por una vía distinta de la integración prevista.
+4. Preparar el mecanismo accesible de reapertura y retirada de decisiones publicitarias usando la API documentada de la CMP elegida. Mantenerlo independiente del permiso actual de Analytics.
+5. Obtener el código real y las instrucciones de integración de la configuración. Probarlo en un entorno de revisión; no habilitar publicidad personalizada sin las señales válidas de la CMP en los territorios correspondientes.
+6. Actualizar privacidad y cookies con los proveedores, finalidades, almacenamiento y plazos realmente observados. Mantener coherencia con Criterios editoriales.
+7. Completar la matriz de pruebas, revisar las ubicaciones de anuncios y publicar únicamente con autorización expresa. Activar publicidad es una decisión separada de corregir las guías.
 
 Google exige una CMP certificada e integrada con el TCF al servir anuncios personalizados a visitantes del EEE, Reino Unido y Suiza. El tratamiento de otros territorios y modalidades debe revisarse según el tráfico y las opciones reales; no se afirma una certificación jurídica global.
 
@@ -42,7 +44,7 @@ Google exige una CMP certificada e integrada con el TCF al servir anuncios perso
 
 ## Información y acceso pendientes
 
-Hace falta acceso autorizado a Privacidad y mensajes de la cuenta de AdSense o que el titular prepare el borrador allí. No se necesitan contraseñas en el chat. Hace falta revisar también el contenedor publicado de GTM para descartar etiquetas publicitarias añadidas fuera del repositorio.
+Ya se accedió a Privacidad y mensajería y se guardó el borrador. Falta revisar el contenedor publicado GTM-W37WQ2SD: la cuenta gestion@inversioneshernandezrd.com no muestra contenedores en Tag Manager. Se solicitó al titular identificar la cuenta administradora o la persona responsable. No se necesitan contraseñas en el chat ni se ampliaron permisos. La aprobación humana de las guías y la procedencia del material siguen pendientes de confirmación.
 
 ## Fuentes oficiales
 
