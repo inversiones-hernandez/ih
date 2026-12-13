@@ -37,4 +37,8 @@ Inicio no bloquea la navegación con video. La presentación se carga únicament
 
 ## Publicidad
 
-El archivo ads.txt y la etiqueta de cuenta identifican el editor declarado ca-pub-2272005848401303. La portada y tres guías de Aprende con IH cargan el fragmento de conexión de AdSense en el encabezado. Las unidades de anuncios, la revisión del sitio y las opciones de consentimiento publicitario se gestionan por separado en AdSense. El diálogo de privacidad de IH controla la medición opcional de Google Tag Manager y otras preferencias locales.
+La metaetiqueta de cuenta en la portada y ads.txt identifican al editor declarado ca-pub-2272005848401303. No cargan anuncios ni acreditan aprobación. Ninguna página de esta versión carga automáticamente el script de AdSense. El panel de IH controla la medición opcional y las preferencias locales; aceptar medición no autoriza publicidad. El mensaje publicitario de AdSense sigue en borrador. Antes de activar anuncios, revisar proveedores, consentimiento e integración real, incluidas las etiquetas publicadas de GTM.
+
+## Revisión editorial y publicación
+
+Las correcciones editoriales están en la propuesta #4 y no se publican automáticamente desde esta rama. La revisión técnica asistida por IA no sustituye la aprobación humana de las doce guías. Consultar docs/AUDITORIA-POLITICAS-20261212.md y docs/GUIAS-PARA-REVISION-HUMANA.md. No fusionar ni desplegar sin autorización expresa.

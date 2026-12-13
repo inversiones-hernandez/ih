@@ -1,9 +1,7 @@
-SITIO INVERSIONES HERNÁNDEZ RD
+INVERSIONES HERNÁNDEZ RD — SITIO PÚBLICO
 
-Sube el contenido de esta carpeta a la raíz del sitio, conservando los nombres de archivo. El paquete incluye páginas, estilos, scripts y todas las imágenes recibidas. Abre index.html para consultar el inicio.
+Sitio estático. La solicitud comienza por WhatsApp; esta web no recibe expedientes. La matriz autorizada de cuotas está en prestamos.js. No cambiar tasas ni condiciones a partir de ejemplos educativos.
 
-Cambios: identidad del encabezado, menú simplificado, portada, secciones repetidas reducidas, enlaces específicos de productos, correo de dirección, aviso de plataforma y enlace alternativo del formulario, calculadora con tasas por período y dos decimales, resumen de referencia en la solicitud, rutas de imágenes y manifiestos corregidas.
+Publicidad desactivada. ads.txt y la metaetiqueta identifican al editor, pero no son aprobación ni cargan anuncios. La medición requiere permiso separado. No activar anuncios al publicar estas correcciones.
 
-Pendiente de confirmar con el negocio: correo direccion@ operativo; tasas y sistema definitivo frente a los documentos de préstamo; cargos aplicables y desembolso neto; ubicación exacta del mapa; plazo de conservación de datos. Las tasas actuales de la calculadora se conservaron. No se modificó el formulario externo ni se publicó el sitio.
-
-Validación: sintaxis JavaScript y enlaces locales. La revisión visual en navegador no estuvo disponible en este entorno.
+Esta rama contiene correcciones editoriales pendientes de revisión y autorización de publicación. Consultar README.md y docs/AUDITORIA-POLITICAS-20261212.md antes de integrar. La aprobación humana de las doce guías y la procedencia del material siguen pendientes. No atribuir credenciales ni revisiones inexistentes.

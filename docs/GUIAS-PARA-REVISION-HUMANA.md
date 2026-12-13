@@ -1,6 +1,6 @@
 # Lectura y revisión humana de las 12 guías
 
-Inversiones Hernández RD. Versiones preparadas el 2 de diciembre de 2026, sin publicar.
+Inversiones Hernández RD. Versiones del borrador: referencias del 2 de diciembre de 2026; comparación de cuotas actualizada el 12 de diciembre de 2026, sin publicar. Revisar el commit final de la propuesta #4.
 
 Este documento reúne el contenido de las guías de la propuesta #4. La revisión técnica asistida por IA ya se realizó; **la aprobación humana sigue pendiente**. No atribuye a nadie una revisión ni una credencial. Las referencias enlazadas son de ampliación y deben leerse con su alcance. Los enlaces relativos corresponden a archivos del repositorio; el texto completo de cada guía se incluye aquí.
 
@@ -101,11 +101,20 @@ Supón que ambas alternativas entregan RD$10,000 sin descuentos. La opción A ti
 
 La opción B reduce la cuota en RD$245, pero aumenta la suma pagada en RD$1,015 y extiende tres vencimientos. El ejemplo no determina cuál puedes asumir ni representa una aprobación. Los porcentajes de todo el plazo tampoco son tasas mensuales o anuales efectivas.
 
+### Comprueba la misma diferencia con la tabla de IH
+
+Como ejercicio con la matriz de cuotas de IH consultada el 12 de diciembre de 2026, un capital de RD$10,000 tiene estas dos alternativas semanales:
+
+- [10 pagos de RD$1,375](soluciones.html?modalidad=semanal&monto=10000&plazo=10#calculadora): suma de cuotas RD$13,750; diferencia sobre el capital RD$3,750.
+- [13 pagos de RD$1,145](soluciones.html?modalidad=semanal&monto=10000&plazo=13#calculadora): suma de cuotas RD$14,885; diferencia sobre el capital RD$4,885.
+
+La alternativa de 13 pagos reduce cada cuota en RD$230, pero suma RD$1,135 más y tres vencimientos adicionales. Son 37.5% y 48.85% sobre el capital en todo el plazo, respectivamente; no son tasas mensuales ni anuales efectivas. La comparación usa únicamente las cuotas de la matriz: no presupone un desembolso neto ni cargos individuales. Si hay descuentos u otros pagos obligatorios, anótalos antes de comparar. Verifica las fechas y las condiciones de tu contrato; esta lectura no determina qué cuota puedes asumir ni garantiza aprobación.
+
 ### Revisa las fechas y el costo completo
 
 Dos cuotas del mismo valor no son iguales si una es diaria y otra quincenal. Revisa también la fecha del primer pago: recibir dinero hoy y pagar mañana exige un flujo diferente que empezar más adelante. Usa el calendario exacto y verifica cómo se tratan días no laborables.
 
-Incluye los cargos obligatorios que no estén ya incorporados en las cuotas, evitando contarlos dos veces. La mora por un atraso futuro no forma parte del costo ordinario si pagas puntualmente, pero sus reglas sí importan. Pregunta además cómo se liquida un pago anticipado y solicita una explicación escrita.
+Incluye los cargos obligatorios pagados por separado que no estén ya incorporados en las cuotas ni descontados del neto recibido. Si un cargo ya redujo lo que recibiste, no lo sumes de nuevo como otra salida. La mora por un atraso futuro no forma parte del costo ordinario si pagas puntualmente, pero sus reglas sí importan. Pregunta además cómo se liquida un pago anticipado y solicita una explicación escrita.
 
 ### Costo simple y tasa efectiva
 

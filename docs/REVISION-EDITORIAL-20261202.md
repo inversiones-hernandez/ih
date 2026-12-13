@@ -56,3 +56,7 @@ Una confirmación general de que se inicie el trabajo no sustituye esta revisió
 ## Comprobaciones técnicas finales
 
 Pasaron audit-static.py, education-links.py, guide-examples.py, education.cjs, prestamos.cjs (107 combinaciones) y privacy.cjs, incluido que aceptar medición mantiene denegadas las tres señales de publicidad. Las siete fuentes externas respondieron HTTP 200. La vista previa no estuvo disponible porque el relé del entorno no estaba activo; la revisión visual del borrador queda pendiente.
+
+## Ampliación del 12 de diciembre de 2026
+
+Se releyeron las doce guías del borrador y las tres políticas señaladas por AdSense. La nueva comparación de cuotas IH se verificó contra la matriz autorizada y se aclaró el doble conteo de cargos retenidos. El informe de alcance, hallazgos y pendientes está en AUDITORIA-POLITICAS-20261212.md. La aprobación humana de las doce versiones finales continúa pendiente.
