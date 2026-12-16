@@ -26,6 +26,12 @@ assert.equal(JSON.parse(w.localStorage.getItem(KEY)).analytics,false);
 click(w,'[data-accept]');
 assert.equal(tags(w),1,'Accept inserts one tracker');
 assert.match(w.document.querySelector('script').src,/gtm\.js\?id=GTM-W37WQ2SD$/);
+const consentUpdates=w.dataLayer.filter(command=>command[0]==='consent'&&command[1]==='update');
+assert.equal(consentUpdates.at(-1)[2].analytics_storage,'granted','Measurement acceptance grants analytics only');
+for(const permission of ['ad_storage','ad_user_data','ad_personalization']){
+  assert.equal(consentUpdates.at(-1)[2][permission],'denied','Measurement acceptance must not grant '+permission);
+}
+assert.equal(w.document.querySelectorAll('script[src*="googlesyndication.com"],script[src*="fundingchoicesmessages.google.com"]').length,0,'Accepting measurement does not activate ads or a CMP');
 click(w,'[data-accept]');assert.equal(tags(w),1,'Repeated accept does not duplicate tag');
 assert.equal(w.localStorage.getItem('ih-theme-preference'),null,'Analytics permission does not imply theme storage');
 w=page(valid());assert.equal(tags(w),0,'Saved refusal respected');
