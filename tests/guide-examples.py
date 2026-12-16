@@ -2,6 +2,7 @@
 from html.parser import HTMLParser
 from pathlib import Path
 from decimal import Decimal
+import re
 
 class Tables(HTMLParser):
  def __init__(self):super().__init__();self.rows=[];self.row=None;self.cell=None
@@ -15,7 +16,7 @@ class Tables(HTMLParser):
   if tag=='tr':self.rows.append(self.row);self.row=None
 
 def rows(slug):
- p=Tables();p.feed(Path('aprende-'+slug+'.html').read_text());return p.rows[1:]
+ p=Tables();source=Path('aprende-'+slug+'.html').read_text();p.feed(re.search(r'<table\b.*?</table>',source,re.S)[0]);return p.rows[1:]
 def n(s):return Decimal(s.replace('RD$','').replace(',','').replace('%','').replace('−','-'))
 def amounts(slug):return {row[0]:n(row[1]) for row in rows(slug)}
 
@@ -38,6 +39,14 @@ r=rows('ingresos-variables')
 for row in r:assert n(row[1])-n(row[2])==n(row[3])
 assert sum(n(row[1]) for row in r)/len(r)==5000
 assert n(r[2][3])-900==-400
+case=Tables()
+page=Path('aprende-ingresos-variables.html').read_text()
+case.feed(re.search(r'<table id="caso-caja-por-fecha">.*?</table>',page,re.S)[0])
+balance=0
+for day,movement,amount,projected in case.rows[1:]:
+ balance+=n(amount);assert balance==n(projected),day
+assert [n(row[3]) for row in case.rows[1:]]==[1500,550,-350,-750,1450]
+
 r=amounts('pago-anticipado');assert r['Capital pendiente']+r['Intereses a la fecha']+r['Otros cargos']==r['Total de liquidación']
 r=amounts('renovar-reenganchar');assert r['Capital de la nueva operación']-r['Aplicación documentada al préstamo anterior']==r['Dinero nuevo recibido']
 r=amounts('ventas-capital-ganancia');assert r['Ventas cobradas']-r['Costo de lo vendido']==r['Margen bruto'];assert r['Margen bruto']-r['Entrega al cliente y empaque de venta']==r['Resultado antes de otras partidas']

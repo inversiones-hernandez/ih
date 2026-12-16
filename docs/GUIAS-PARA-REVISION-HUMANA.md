@@ -437,6 +437,24 @@ Un apartado para compensar ingresos irregulares y un fondo de emergencias cumple
 
 Si aparece un faltante, identifica su causa y comunícalo a tiempo. No presupongas que una renovación estará disponible para cubrirlo ni que un acuerdo verbal modificó tu calendario.
 
+### Una semana que termina bien, pero no llega a la cuota
+
+Imagina que haces trabajos por encargo y comienzas el lunes con RD$1,500 disponibles. Esperas RD$2,200 de un cliente para el viernes y tienes otra cotización de RD$1,200 aún sin confirmar. Cuenta el primer cobro en la fecha prevista, pero no incluyas la cotización. Para probar este ejercicio, anota los gastos pequeños de trabajo y del hogar por separado; un monto pequeño también quita dinero disponible antes de una cuota.
+
+| Día | Movimiento previsto | Importe | Saldo proyectado |
+| --- | --- | --- | --- |
+| Lunes | Dinero disponible al comenzar | RD$1,500 | RD$1,500 |
+| Martes | Comida y transporte previstos | −RD$950 | RD$550 |
+| Miércoles | Cuota que vence ese día | −RD$900 | −RD$350 |
+| Jueves | Materiales comprometidos para un trabajo | −RD$400 | −RD$750 |
+| Viernes | Cobro esperado para esa fecha | RD$2,200 | RD$1,450 |
+
+El saldo de RD$1,450 del viernes no paga por adelantado la cuota: el miércoles faltan RD$350 y, contando los materiales del jueves, faltan RD$750 antes del cobro. Los números negativos son una alerta de planificación, no pagos realizados. Si el cobro del viernes se retrasa, no lo muevas a una fecha anterior en tu registro ni lo des por recibido.
+
+Pruébalo con tus fechas. Separa lo que ya tienes de lo que esperas cobrar. Marca la fecha del primer faltante. Si algún gasto no está comprometido, revisa si puede esperar; si el pago de una cuota está en riesgo, consulta al acreedor antes de que venza. No trates el dinero reservado para un encargo como ganancia: primero separa el costo del trabajo. Para seguir, usa la plantilla de presupuesto de IH y la guía sobre ventas, capital y ganancia.
+
+Para ampliar: [ProUsuario: ingresos variables](https://www.prousuario.gob.do/educacion-financiera/blog/ingresos-variables-crea-tu-presupuesto-siguiendo-estos-pasos/), [ProUsuario: gastos pequeños (video)](https://www.youtube.com/watch?v=m-fDfGm_Qrk) y [CFPB: calendario de flujo de efectivo](https://files.consumerfinance.gov/f/documents/bcfp_your-money-goals_a-financial-empowerment-toolkit_es.pdf#page=192). Ejemplo y cálculos de IH.
+
 ### Aplica el ejercicio a tus registros
 
 Utiliza la plantilla de presupuesto y anota cuatro o cinco semanas, incluyendo el saldo inicial de cada una. La calculadora muestra un período a la vez; acompáñala del calendario para no esconder un vencimiento. No hay un nivel de ingreso o un porcentaje universal que garantice poder asumir otra deuda.
