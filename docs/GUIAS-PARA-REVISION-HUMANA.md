@@ -1,6 +1,6 @@
 # Lectura y revisión humana de las 12 guías
 
-Inversiones Hernández RD. Versiones del borrador: referencias del 2 de diciembre de 2026; comparación de cuotas actualizada el 12 de diciembre de 2026, sin publicar. Revisar el commit final de la propuesta #4.
+Inversiones Hernández RD. Versiones del borrador: referencias del 2 de diciembre de 2026; comparación de cuotas del 12 de diciembre y ejercicios editoriales del 16 de diciembre de 2026, sin publicar. Revisar el commit final de la propuesta #4.
 
 Este documento reúne el contenido de las guías de la propuesta #4. La revisión técnica asistida por IA ya se realizó; **la aprobación humana sigue pendiente**. No atribuye a nadie una revisión ni una credencial. Las referencias enlazadas son de ampliación y deben leerse con su alcance. Los enlaces relativos corresponden a archivos del repositorio; el texto completo de cada guía se incluye aquí.
 
@@ -115,6 +115,12 @@ La alternativa de 13 pagos reduce cada cuota en RD$230, pero suma RD$1,135 más 
 Dos cuotas del mismo valor no son iguales si una es diaria y otra quincenal. Revisa también la fecha del primer pago: recibir dinero hoy y pagar mañana exige un flujo diferente que empezar más adelante. Usa el calendario exacto y verifica cómo se tratan días no laborables.
 
 Incluye los cargos obligatorios pagados por separado que no estén ya incorporados en las cuotas ni descontados del neto recibido. Si un cargo ya redujo lo que recibiste, no lo sumes de nuevo como otra salida. La mora por un atraso futuro no forma parte del costo ordinario si pagas puntualmente, pero sus reglas sí importan. Pregunta además cómo se liquida un pago anticipado y solicita una explicación escrita.
+
+### Prueba los dos planes con un presupuesto semanal
+
+Si después de cubrir gastos esenciales, deudas actuales y tu reserva te quedan RD$1,300 en una semana normal, la cuota de RD$1,375 no cabe: te faltan RD$75. La de RD$1,145 deja RD$155 esa semana, pero añade tres pagos y RD$1,135 al total. Si en una semana floja solo te quedan RD$1,000, tampoco cabe esta última: faltan RD$145.
+
+Usa la [calculadora de presupuesto](herramientas.html) con una semana normal y otra floja. Después abre el plan de IH y coloca cada vencimiento frente a la fecha en que realmente cobras. Que la cuota quepa en una semana no significa que quepa durante todo el plazo. Los presupuestos de este ejemplo son ficticios.
 
 ### Costo simple y tasa efectiva
 
@@ -624,6 +630,12 @@ Anota cuánto faltaba por pagar, qué efectivo necesitas y cómo cambiarán cuot
 
 Considera también la alternativa de terminar la deuda vigente o solicitar un importe distinto, si está disponible. La decisión debe apoyarse en tu presupuesto y las condiciones escritas, no solo en la facilidad de recibir dinero hoy.
 
+### Separa por escrito el cierre y la nueva solicitud
+
+Haz dos anotaciones independientes. En «Préstamo anterior», apunta la fecha del último pago, el saldo que IH reconoció y la referencia del comprobante. En «Nueva solicitud», apunta solo lo que te propongan para la nueva operación: capital, dinero que recibirías, cuota, número de pagos y total programado.
+
+Si tu banco muestra el último pago como completado pero el saldo en IH no está confirmado, deja ese campo como «pendiente de confirmar», no como cero. Usa la [guía para conciliar pagos](aprende-conciliar-pagos.html) y consulta por un [canal oficial de IH](canales-oficiales.html) antes de comparar la renovación.
+
 ### Señales para detener la firma
 
 - No entregan el desglose del saldo anterior.
@@ -688,6 +700,12 @@ Comprueba que la suma de los conceptos coincide con el monto reconocido y con tu
 Envía al emisor la referencia del préstamo, la fecha, el monto y el comprobante original por el canal confirmado. Explica la diferencia concreta: pago duplicado, fecha incorrecta, total distinto o aplicación a otro préstamo. Pide una respuesta y, si procede, un recibo corregido vinculado al anterior.
 
 No edites la imagen original para “arreglarla”. Conserva ambas versiones y la aclaración. Si un recibo fue anulado, pregunta cuál es el documento válido y verifica que el dinero se aplicó una sola vez. Una referencia repetida no siempre significa un mismo pago, por lo que hacen falta más datos para conciliar.
+
+### Practica con el recibo anotado de IH
+
+Abre el [recibo de ejemplo de IH](ejemplo-recibo.html) y busca tres datos: la referencia, el importe recibido y el saldo que muestra. Anótalos en una fila junto con la fecha. Al hacer la misma comprobación con tu recibo real, lleva por separado lo transferido, lo que IH reconoció y el saldo después del pago; no son tres nombres para el mismo importe.
+
+Si aparecen dos comprobantes por el mismo importe, no los sumes sin cotejar fecha y referencia. Un comprobante reenviado puede parecer un segundo pago. Si no puedes distinguirlos, pide una aclaración por el [canal oficial de IH](canales-oficiales.html) antes de registrar otro abono.
 
 ### Un archivo que puedas encontrar
 
